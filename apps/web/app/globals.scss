@@ -1,0 +1,7 @@
+@use '../styles/tokens' as *;
+* { box-sizing: border-box; }
+body { margin: 0; background: $surface-base; color: $brand-primary; font-family: Montserrat, Arial, sans-serif; line-height: 1.5; }
+header { padding: 24px; background: $surface-card; text-align: center; font-weight: 600; }
+.hero { margin: 24px auto; padding: clamp(24px, 8vw, 80px); max-width: 1200px; background: $brand-soft; }
+h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(40px, 6vw, 56px); line-height: 1.15; margin: 16px 0; }
+.eyebrow, .notice { font-size: 14px; color: $text-secondary; }
