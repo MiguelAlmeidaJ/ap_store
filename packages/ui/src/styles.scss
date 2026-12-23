@@ -1,0 +1,11 @@
+@use './tokens' as *;
+.ap-button { display:inline-block; padding:12px 24px; border:1px solid black; font:inherit; font-weight:600; cursor:pointer; text-decoration:none; }
+.ap-button.primary {background:$brand-primary;color:$surface-card}
+.ap-button.secondary {background:transparent;color:$brand-primary}
+.ap-button:disabled {opacity:.5;cursor:not-allowed}
+.ap-card {padding:24px;background:$surface-card;border:1px solid $brand-soft}
+.ap-field {display:grid;gap:8px}
+.ap-field input {padding:12px;font:inherit;border:1px solid $text-secondary;min-width:0}
+.ap-badge {font-size:14px;font-weight:600;color:$text-secondary}
+.ap-badge.success {color:#21643d}.ap-badge.warning {color:#805200}.ap-badge.error {color:#a22626}
+dialog {max-width:min(90vw,480px);padding:24px;border:1px solid black}dialog::backdrop {background:rgba(0,0,0,.55)}

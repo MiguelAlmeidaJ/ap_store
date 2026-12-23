@@ -1,7 +1,1 @@
-$brand-primary: #000000;
-$brand-accent: #B49A78;
-$brand-soft: #D8C7B5;
-$surface-base: #F5F1EB;
-$surface-card: #FFFFFF;
-$text-secondary: #514940;
-$spacing-unit: 8px;
+@forward '../../../packages/ui/src/tokens';

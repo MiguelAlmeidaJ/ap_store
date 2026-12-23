@@ -12,7 +12,10 @@
     "lint": "turbo lint",
     "format": "prettier --write .",
     "db:generate": "pnpm --filter @ap/database generate",
-    "db:migrate": "pnpm --filter @ap/database migrate"
+    "db:migrate": "pnpm --filter @ap/database migrate",
+    "test": "node --test tests/*.test.mjs",
+    "check": "pnpm lint && pnpm test && pnpm build",
+    "db:deploy": "pnpm --filter @ap/database exec prisma migrate deploy"
   },
   "devDependencies": {
     "turbo": "^2.5.0",

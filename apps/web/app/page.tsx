@@ -1,3 +1,3 @@
-export default function Home() {
-  return <main><header>Além dos Pés</header><section className="hero"><p className="eyebrow">LUXO ATEMPORAL</p><h1>Seu estilo vai além.</h1><p>Escolhas que acompanham seu estilo, em todos os momentos.</p><p className="notice">Loja digital em desenvolvimento.</p></section></main>;
-}
+import Link from 'next/link';
+import { StoreShell } from '../components/store-shell';
+export default function Home(){return <StoreShell><section className="hero"><p className="eyebrow">LUXO ATEMPORAL</p><h1>Seu estilo vai além.</h1><p>Escolhas que acompanham seu estilo, em todos os momentos.</p><Link className="ap-button primary" href="/loja">Explorar coleção</Link></section><section className="content"><h2>Encontre seu estilo</h2><div className="categories">{['Calçados','Bolsas','Acessórios'].map(t=><Link key={t} href="/loja">{t}</Link>)}</div><h2>Além dos Pés</h2><p>Elegância atemporal, personalidade e cuidado em cada detalhe.</p><p>Loja digital em desenvolvimento. Compras indisponíveis.</p></section></StoreShell>;}

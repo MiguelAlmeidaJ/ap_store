@@ -5,3 +5,17 @@ header { padding: 24px; background: $surface-card; text-align: center; font-weig
 .hero { margin: 24px auto; padding: clamp(24px, 8vw, 80px); max-width: 1200px; background: $brand-soft; }
 h1 { font-family: 'Cormorant Garamond', Georgia, serif; font-weight: 600; font-size: clamp(40px, 6vw, 56px); line-height: 1.15; margin: 16px 0; }
 .eyebrow, .notice { font-size: 14px; color: $text-secondary; }
+
+a {color:inherit} :focus-visible {outline:3px solid black;outline-offset:4px}
+.announcement {background:black;color:white;text-align:center;padding:8px;font-size:12px;letter-spacing:.12em}
+.store-header {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding:24px clamp(16px,5vw,80px)}
+nav {display:flex;flex-wrap:wrap;gap:16px} nav a {text-decoration:none} nav a:hover {text-decoration:underline}
+.brand {font-weight:600;letter-spacing:.08em;text-decoration:none}
+.content {max-width:1200px;margin:auto;padding:24px}
+.categories {display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:16px}
+.categories a {background:white;padding:32px 24px;text-decoration:none}
+footer {padding:32px;text-align:center;color:$text-secondary}
+.dashboard {display:grid;grid-template-columns:240px 1fr;min-height:100vh}
+.sidebar {background:black;color:white;padding:24px}.sidebar nav {flex-direction:column;margin-top:24px}
+.dashboard-content {padding:32px;min-width:0}
+@media(max-width:760px){.dashboard {grid-template-columns:1fr}.dashboard-content {padding:16px}.sidebar nav {flex-direction:row}.store-header {justify-content:center}}
