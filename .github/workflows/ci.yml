@@ -38,6 +38,13 @@ jobs:
       - name: Redis and BullMQ integration
         run: pnpm --filter @ap/worker exec node tests/redis.integration.mjs
         timeout-minutes: 2
+      - name: Install browser test tools in temporary directory
+        run: npm install --prefix "$RUNNER_TEMP/ap-browser" --no-save --no-package-lock playwright@1.56.1 axe-core@4.11.0
+      - name: Install Chromium
+        run: "$RUNNER_TEMP/ap-browser/node_modules/.bin/playwright" install --with-deps chromium
+      - name: Responsive and accessibility browser checks
+        run: NODE_PATH="$RUNNER_TEMP/ap-browser/node_modules" node tests/browser/foundation.cjs
+        timeout-minutes: 5
       - uses: actions/upload-artifact@v4
         with:
           name: pnpm-lock
