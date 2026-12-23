@@ -19,3 +19,9 @@ footer {padding:32px;text-align:center;color:$text-secondary}
 .sidebar {background:black;color:white;padding:24px}.sidebar nav {flex-direction:column;margin-top:24px}
 .dashboard-content {padding:32px;min-width:0}
 @media(max-width:760px){.dashboard {grid-template-columns:1fr}.dashboard-content {padding:16px}.sidebar nav {flex-direction:row}.store-header {justify-content:center}}
+
+.brand-logo { display:inline-flex; align-items:center; justify-content:center; padding:8px; flex-shrink:0; }
+.brand-logo img { display:block; max-width:100%; }
+.store-footer { background:$brand-primary; color:$surface-card; }
+.sidebar :focus-visible, .store-footer :focus-visible { outline-color:$surface-card; }
+@media(max-width:760px){.store-header .brand-logo {order:-1;flex-basis:100%;}}
