@@ -19,7 +19,8 @@
         "PORT",
         "AUTH_ORIGIN",
         "AUTH_SECURE_COOKIE",
-        "NODE_ENV"
+        "NODE_ENV",
+        "API_PORT"
       ]
     },
     "lint": {

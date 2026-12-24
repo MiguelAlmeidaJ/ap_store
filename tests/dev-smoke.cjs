@@ -1,7 +1,7 @@
 const { spawn } = require('node:child_process');
 const assert = require('node:assert/strict');
 const { once } = require('node:events');
-const child = spawn(process.execPath, ['scripts/dev.mjs'], { env: { ...process.env, PORT: '3001' }, stdio: 'inherit', detached: true });
+const child = spawn(process.execPath, ['scripts/dev.mjs'], { env: { ...process.env, PORT: '3001', API_PORT: '3001' }, stdio: 'inherit', detached: true });
 async function ready(url) {
   for (let i = 0; i < 90; i++) {
     if (child.exitCode !== null) throw Error('Development process stopped');

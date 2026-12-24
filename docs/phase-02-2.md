@@ -7,3 +7,5 @@ Local: Node 24 ou 26, pnpm install --frozen-lockfile, pnpm db:generate, pnpm db:
 
 ## Desenvolvimento e diagnóstico
 pnpm dev carrega .env da raiz (sem sobrescrever variáveis exportadas) e inicia Turbo em modo loose para repassar o ambiente. API compila TypeScript e reinicia servidor após compilação bem-sucedida. Execute após pnpm db:generate e migrations/seed. O bootstrap usa códigos de diagnóstico fixos sem imprimir entradas, senha, URL ou mensagens brutas do Prisma. Verifica configuração, Argon2id, schema, função ADMIN, conta existente e marcador. Bloqueio consultado via queryRaw com retorno inteiro, evitando desserialização do tipo void do PostgreSQL. Não é necessário downgrade do Node 26. Os testes do bootstrap exigem banco descartável; nunca executar contra produção.
+
+Portas de desenvolvimento: Next.js usa explicitamente 3000; NestJS usa API_PORT (fallback PORT legado, depois 3001). O CI #21 falhou por colisão de portas, não por incompatibilidade do Node. A correção mantém os testes de bootstrap e desenvolvimento obrigatórios.
