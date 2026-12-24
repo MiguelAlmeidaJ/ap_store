@@ -3,7 +3,9 @@
   "private": true,
   "scripts": {
     "generate": "prisma generate",
-    "migrate": "prisma migrate dev"
+    "migrate": "prisma migrate dev",
+    "seed": "node prisma/seed.mjs",
+    "test:integration": "node --test tests/identity.integration.mjs"
   },
   "dependencies": {
     "@prisma/client": "^6.8.0"

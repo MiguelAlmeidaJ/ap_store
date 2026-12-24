@@ -34,6 +34,12 @@ jobs:
       - run: pnpm install --frozen-lockfile
       - run: pnpm db:generate
       - run: pnpm db:deploy
+      - run: pnpm db:seed
+      - name: Identity PostgreSQL integration
+        run: pnpm db:test:integration
+        env:
+          IDENTITY_TEST_DATABASE: '1'
+        timeout-minutes: 2
       - run: pnpm check
       - name: Redis and BullMQ integration
         run: pnpm --filter @ap/worker exec node tests/redis.integration.mjs

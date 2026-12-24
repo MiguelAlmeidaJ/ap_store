@@ -15,7 +15,9 @@
     "db:migrate": "pnpm --filter @ap/database migrate",
     "test": "node --test tests/*.test.mjs",
     "check": "pnpm lint && pnpm test && pnpm build",
-    "db:deploy": "pnpm --filter @ap/database exec prisma migrate deploy"
+    "db:deploy": "pnpm --filter @ap/database exec prisma migrate deploy",
+    "db:seed": "pnpm --filter @ap/database seed",
+    "db:test:integration": "pnpm --filter @ap/database test:integration"
   },
   "devDependencies": {
     "turbo": "^2.5.0",

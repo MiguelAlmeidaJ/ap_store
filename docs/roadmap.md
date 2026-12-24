@@ -1,7 +1,7 @@
 # Roadmap
 
-1. Fundação técnica e identidade visual
-2. Identidade e permissões
+1. Fundação técnica e identidade visual — aprovada no CI #18 (bff4ed4)
+2. Identidade e permissões — 02.1 implementada, CI pendente
 3. Catálogo e estoque compartilhado
 4. Clientes e precificação
 5. PDV sem controle de caixa
