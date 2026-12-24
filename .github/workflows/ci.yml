@@ -51,9 +51,6 @@ jobs:
         env:
           AUTH_TEST_DATABASE: '1'
         timeout-minutes: 3
-      - name: Development startup smoke test
-        run: node tests/dev-smoke.cjs
-        timeout-minutes: 3
       - name: Redis and BullMQ integration
         run: pnpm --filter @ap/worker exec node tests/redis.integration.mjs
         timeout-minutes: 2
@@ -65,6 +62,9 @@ jobs:
       - name: Responsive and accessibility browser checks
         run: NODE_PATH="$RUNNER_TEMP/ap-browser/node_modules" node tests/browser/foundation.cjs
         timeout-minutes: 5
+      - name: Development startup smoke test
+        run: node tests/dev-smoke.cjs
+        timeout-minutes: 3
       - uses: actions/upload-artifact@v4
         with:
           name: pnpm-lock-node-${{ matrix.node }}
