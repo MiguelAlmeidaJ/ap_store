@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "packageManager": "pnpm@10.11.0",
   "engines": {
-    "node": ">=22"
+    "node": ">=24.7.0 <25"
   },
   "scripts": {
     "dev": "turbo dev",
@@ -17,7 +17,9 @@
     "check": "pnpm lint && pnpm test && pnpm build",
     "db:deploy": "pnpm --filter @ap/database exec prisma migrate deploy",
     "db:seed": "pnpm --filter @ap/database seed",
-    "db:test:integration": "pnpm --filter @ap/database test:integration"
+    "db:test:integration": "pnpm --filter @ap/database test:integration",
+    "auth:test:integration": "pnpm --filter @ap/api test:integration",
+    "auth:bootstrap-admin": "pnpm --filter @ap/api admin:bootstrap"
   },
   "devDependencies": {
     "turbo": "^2.5.0",

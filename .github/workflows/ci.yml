@@ -30,7 +30,7 @@ jobs:
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-node@v4
         with:
-          node-version: 22
+          node-version: 24
       - run: pnpm install --frozen-lockfile
       - run: pnpm db:generate
       - run: pnpm db:deploy
@@ -41,6 +41,11 @@ jobs:
           IDENTITY_TEST_DATABASE: '1'
         timeout-minutes: 2
       - run: pnpm check
+      - name: Auth API integration
+        run: pnpm auth:test:integration
+        env:
+          AUTH_TEST_DATABASE: '1'
+        timeout-minutes: 3
       - name: Redis and BullMQ integration
         run: pnpm --filter @ap/worker exec node tests/redis.integration.mjs
         timeout-minutes: 2

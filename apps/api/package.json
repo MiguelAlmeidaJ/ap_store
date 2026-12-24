@@ -2,10 +2,13 @@
   "name": "@ap/api",
   "private": true,
   "scripts": {
-    "dev": "tsx watch src/main.ts",
+    "dev": "tsc --watch --preserveWatchOutput",
     "build": "tsc",
     "start": "node dist/main.js",
-    "lint": "eslint src"
+    "lint": "eslint src",
+    "dev:serve": "node --watch dist/main.js",
+    "admin:bootstrap": "node dist/modules/auth/bootstrap-admin.js",
+    "test:integration": "node --test tests/auth.integration.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.0",
@@ -13,7 +16,9 @@
     "@nestjs/platform-express": "^11.0.0",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.0",
-    "zod": "^3.25.0"
+    "zod": "^3.25.0",
+    "@prisma/client": "^6.8.0",
+    "ioredis": "^5.6.0"
   },
   "devDependencies": {
     "tsx": "^4.19.0",
