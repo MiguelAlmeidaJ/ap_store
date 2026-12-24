@@ -2,13 +2,13 @@
   "name": "@ap/api",
   "private": true,
   "scripts": {
-    "dev": "tsc --watch --preserveWatchOutput",
+    "dev": "node scripts/dev.cjs",
     "build": "tsc",
     "start": "node dist/main.js",
     "lint": "eslint src",
     "dev:serve": "node --watch dist/main.js",
     "admin:bootstrap": "node dist/modules/auth/bootstrap-admin.js",
-    "test:integration": "node --test tests/auth.integration.cjs"
+    "test:integration": "node --test tests/auth.integration.cjs tests/bootstrap-admin.integration.cjs"
   },
   "dependencies": {
     "@nestjs/common": "^11.0.0",

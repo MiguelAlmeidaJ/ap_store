@@ -12,7 +12,15 @@
     },
     "dev": {
       "cache": false,
-      "persistent": true
+      "persistent": true,
+      "env": [
+        "DATABASE_URL",
+        "REDIS_URL",
+        "PORT",
+        "AUTH_ORIGIN",
+        "AUTH_SECURE_COOKIE",
+        "NODE_ENV"
+      ]
     },
     "lint": {
       "dependsOn": [

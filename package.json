@@ -4,10 +4,10 @@
   "version": "0.1.0",
   "packageManager": "pnpm@10.11.0",
   "engines": {
-    "node": ">=24.7.0 <25"
+    "node": ">=24.7.0 <27"
   },
   "scripts": {
-    "dev": "turbo dev",
+    "dev": "node scripts/dev.mjs",
     "build": "turbo build",
     "lint": "turbo lint",
     "format": "prettier --write .",

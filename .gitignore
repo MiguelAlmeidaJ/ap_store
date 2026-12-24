@@ -5,3 +5,7 @@ dist/
 .env
 .env.local
 coverage/
+
+*.sql.bak
+backup*.sql
+cookies.txt
